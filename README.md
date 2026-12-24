@@ -143,7 +143,6 @@ aws-cloud-practitioner-notes/
 Cybersecurity Engineering Student | Aspiring Cloud & DevOps Engineer
 
 - [LinkedIn](https://linkedin.com/in/bouidioua-seif-eddine-b826692a6/)
-- [GitHub](https://github.com/seifbouidioua-2005)
 
 ---
 
